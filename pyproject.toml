@@ -18,6 +18,7 @@ fareloot = "fareloot.cli:app"
 
 [dependency-groups]
 dev = [
+    "hypothesis>=6.179.0",
     "pytest>=8.0",
     "ruff>=0.5",
     "time-machine>=3.6.0",
