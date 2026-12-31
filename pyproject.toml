@@ -20,6 +20,7 @@ fareloot = "fareloot.cli:app"
 dev = [
     "pytest>=8.0",
     "ruff>=0.5",
+    "time-machine>=3.6.0",
 ]
 
 [build-system]
